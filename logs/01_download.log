@@ -1,0 +1,77 @@
+Loading required package: Biobase
+Loading required package: BiocGenerics
+Loading required package: generics
+
+Attaching package: ‘generics’
+
+The following objects are masked from ‘package:base’:
+
+    as.difftime, as.factor, as.ordered, intersect, is.element, setdiff,
+    setequal, union
+
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, is.unsorted, lapply, Map, mapply, match, mget,
+    order, paste, pmax, pmax.int, pmin, pmin.int, Position, rank,
+    rbind, Reduce, rownames, sapply, saveRDS, table, tapply, unique,
+    unsplit, which.max, which.min
+
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+Setting options('download.file.method.GEOquery'='auto')
+Setting options('GEOquery.inmemory.gpl'=FALSE)
+
+Attaching package: ‘limma’
+
+The following object is masked from ‘package:BiocGenerics’:
+
+    plotMA
+
+Downloading GSE57338 - Heart Failure dataset
+313 samples: 177 HF + 136 normal
+Found 1 file(s)
+GSE57338_series_matrix.txt.gz
+Expression matrix: 33297 313 
+Samples: 313 
+Genes: 33297 
+
+Available clinical columns:
+ [1] "title"                   "geo_accession"          
+ [3] "status"                  "submission_date"        
+ [5] "last_update_date"        "type"                   
+ [7] "channel_count"           "source_name_ch1"        
+ [9] "organism_ch1"            "characteristics_ch1"    
+[11] "characteristics_ch1.1"   "characteristics_ch1.2"  
+[13] "characteristics_ch1.3"   "characteristics_ch1.4"  
+[15] "treatment_protocol_ch1"  "growth_protocol_ch1"    
+[17] "molecule_ch1"            "extract_protocol_ch1"   
+[19] "label_ch1"               "label_protocol_ch1"     
+[21] "taxid_ch1"               "hyb_protocol"           
+[23] "scan_protocol"           "description"            
+[25] "description.1"           "data_processing"        
+[27] "platform_id"             "contact_name"           
+[29] "contact_email"           "contact_phone"          
+[31] "contact_department"      "contact_institute"      
+[33] "contact_address"         "contact_city"           
+[35] "contact_state"           "contact_zip/postal_code"
+[37] "contact_country"         "supplementary_file"     
+[39] "data_row_count"          "age:ch1"                
+[41] "disease status:ch1"      "gender:ch1"             
+[43] "heart failure:ch1"       "tissue:ch1"             
+
+Saved expression_raw.csv
+Saved clinical_raw.csv
+Download complete!

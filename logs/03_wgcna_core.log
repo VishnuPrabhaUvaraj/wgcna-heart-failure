@@ -1,0 +1,116 @@
+Loading required package: dynamicTreeCut
+Loading required package: fastcluster
+
+Attaching package: ‘fastcluster’
+
+The following object is masked from ‘package:stats’:
+
+    hclust
+
+
+Attaching package: ‘WGCNA’
+
+The following object is masked from ‘package:stats’:
+
+    cor
+
+Allowing multi-threading with up to 4 threads.
+================================================== 
+WGCNA CORE ANALYSIS
+================================================== 
+Expression matrix: 313 5000 
+
+Step 1: Choosing soft-thresholding power...
+pickSoftThreshold: will use block size 5000.
+ pickSoftThreshold: calculating connectivity for given powers...
+   ..working on genes 1 through 5000 of 5000
+   Power SFT.R.sq  slope truncated.R.sq mean.k. median.k. max.k.
+1      1  0.22200 24.600          0.959 2530.00  2530.000 2660.0
+2      2  0.13200  7.780          0.974 1320.00  1320.000 1480.0
+3      3  0.00613  0.876          0.937  710.00   708.000  889.0
+4      4  0.08140 -1.770          0.889  394.00   388.000  566.0
+5      5  0.44300 -2.860          0.963  225.00   218.000  382.0
+6      6  0.65000 -2.830          0.984  133.00   125.000  269.0
+7      7  0.75200 -2.630          0.987   81.00    73.900  196.0
+8      8  0.81100 -2.370          0.991   51.00    44.500  147.0
+9      9  0.84000 -2.210          0.990   33.20    27.200  114.0
+10    10  0.85500 -2.130          0.988   22.30    17.100   91.8
+11    11  0.86000 -2.050          0.985   15.40    10.900   75.2
+12    12  0.86600 -1.980          0.983   11.00     7.170   62.6
+13    13  0.85800 -1.960          0.975    8.08     4.830   52.8
+14    14  0.86100 -1.900          0.973    6.08     3.280   45.0
+15    15  0.86800 -1.830          0.981    4.69     2.300   38.7
+16    16  0.85300 -1.810          0.960    3.69     1.620   33.6
+17    17  0.88500 -1.700          0.964    2.96     1.170   29.3
+18    18  0.92700 -1.590          0.967    2.42     0.857   25.8
+19    19  0.90000 -1.610          0.924    2.01     0.615   23.5
+20    20  0.89800 -1.640          0.916    1.69     0.449   22.9
+null device 
+          1 
+Saved: figures/soft_threshold.png
+Selected soft power: 10 
+
+Step 2: Building co-expression network...
+This may take 10–30 minutes...
+ Calculating module eigengenes block-wise from all genes
+   Flagging genes and samples with too many missing values...
+    ..step 1
+ ..Working on block 1 .
+    TOM calculation: adjacency..
+    ..will use 4 parallel threads.
+     Fraction of slow calculations: 0.000000
+    ..connectivity..
+    ..matrix multiplication (system BLAS)..
+    ..normalization..
+    ..done.
+   ..saving TOM for block 1 into file data/processed/TOM-block.1.RData
+ ....clustering..
+ ....detecting modules..
+ ....calculating module eigengenes..
+ ....checking kME in modules..
+     ..removing 444 genes from module 1 because their KME is too low.
+     ..removing 348 genes from module 2 because their KME is too low.
+     ..removing 282 genes from module 3 because their KME is too low.
+     ..removing 25 genes from module 4 because their KME is too low.
+     ..removing 123 genes from module 5 because their KME is too low.
+     ..removing 62 genes from module 6 because their KME is too low.
+     ..removing 8 genes from module 7 because their KME is too low.
+     ..removing 5 genes from module 8 because their KME is too low.
+     ..removing 39 genes from module 9 because their KME is too low.
+     ..removing 2 genes from module 10 because their KME is too low.
+     ..removing 1 genes from module 11 because their KME is too low.
+     ..removing 1 genes from module 12 because their KME is too low.
+     ..removing 1 genes from module 14 because their KME is too low.
+     ..removing 4 genes from module 16 because their KME is too low.
+     ..removing 2 genes from module 17 because their KME is too low.
+     ..removing 3 genes from module 18 because their KME is too low.
+  ..reassigning 83 genes from module 1 to modules with higher KME.
+  ..reassigning 21 genes from module 2 to modules with higher KME.
+  ..reassigning 66 genes from module 3 to modules with higher KME.
+  ..reassigning 27 genes from module 4 to modules with higher KME.
+  ..reassigning 20 genes from module 5 to modules with higher KME.
+  ..reassigning 5 genes from module 6 to modules with higher KME.
+  ..reassigning 27 genes from module 7 to modules with higher KME.
+  ..reassigning 10 genes from module 8 to modules with higher KME.
+  ..reassigning 2 genes from module 9 to modules with higher KME.
+  ..reassigning 2 genes from module 10 to modules with higher KME.
+  ..reassigning 3 genes from module 12 to modules with higher KME.
+  ..reassigning 5 genes from module 15 to modules with higher KME.
+  ..reassigning 10 genes from module 18 to modules with higher KME.
+ ..merging modules that are too close..
+     mergeCloseModules: Merging modules whose distance is less than 0.25
+       Calculating new MEs...
+
+Module summary:
+Number of modules: 18 
+
+   0    1    2    3    4    5    6    7    8    9   10   11   12   13   14   15 
+1369  524  521  492  352  252  237  205  188  147  130  118   99   82   74   70 
+  16   17   18 
+  60   49   31 
+null device 
+          1 
+Saved: figures/module_dendrogram.png
+
+Modules saved to results/gene_modules.csv
+WGCNA core analysis complete!

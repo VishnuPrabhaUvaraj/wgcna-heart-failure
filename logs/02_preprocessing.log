@@ -1,0 +1,40 @@
+Loading required package: dynamicTreeCut
+Loading required package: fastcluster
+
+Attaching package: ‘fastcluster’
+
+The following object is masked from ‘package:stats’:
+
+    hclust
+
+
+Attaching package: ‘WGCNA’
+
+The following object is masked from ‘package:stats’:
+
+    cor
+
+================================================== 
+PREPROCESSING
+Raw expression: 33297 313 
+Detected status column: heart.failure.ch1 
+Unique values:
+
+ no yes 
+136 177 
+Group distribution:
+
+HeartFailure       Normal 
+         177          136 
+After expression filter: 26126 313 
+After normalisation: 26126 313 
+Checking for outlier samples...
+null device 
+          1 
+Saved: figures/sample_clustering.png
+Samples after outlier removal: 313 
+Top variable genes selected: 5000 
+
+Saved processed data
+Final expression: 5000 313 
+Preprocessing complete!

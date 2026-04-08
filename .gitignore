@@ -1,0 +1,11 @@
+data/raw/
+data/processed/*.rds
+data/processed/TOM*
+results/wgcna_network.rds
+results/wgcna_data.rds
+__pycache__/
+*.pyc
+.RData
+.Rhistory
+data/
+*.rds

@@ -1,0 +1,39 @@
+Loading required package: dynamicTreeCut
+Loading required package: fastcluster
+
+Attaching package: ‘fastcluster’
+
+The following object is masked from ‘package:stats’:
+
+    hclust
+
+
+Attaching package: ‘WGCNA’
+
+The following object is masked from ‘package:stats’:
+
+    cor
+
+MODULE-TRAIT CORRELATION ANALYSIS
+Expression matrix: 313 5000 
+Module eigengenes computed: 19 
+Traits used:
+[1] "HF_status"               "channel_count"          
+[3] "taxid_ch1"               "contact_zip.postal_code"
+[5] "data_row_count"          "age.ch1"                
+
+Module-trait correlations computed
+null device 
+          1 
+Saved: figures/module_trait_heatmap.png
+
+Top 5 modules correlated with Heart Failure:
+                     module     cor_HF      pval_HF significant
+MEgreenyellow MEgreenyellow -0.8019798 1.437907e-71        TRUE
+MEred                 MEred  0.7321193 8.573983e-54        TRUE
+MEpurple           MEpurple  0.6213830 8.072528e-35        TRUE
+MEgreen             MEgreen -0.5426969 2.273906e-25        TRUE
+MEgrey60           MEgrey60 -0.5304435 4.108137e-24        TRUE
+
+Top module: greenyellow 
+Module-trait analysis complete!
